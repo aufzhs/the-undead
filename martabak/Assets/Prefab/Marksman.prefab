@@ -203,8 +203,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHP: 80
   destroyOnDeath: 1
-  damageIndicatorPrefab: {fileID: 6830690466764654086, guid: ac4ddef1de5915b4badcceece77a13d2, type: 3}
-  damageIndicatorOffset: {x: 0, y: 0.15, z: 0}
 --- !u!61 &3650279811300973189
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -293,7 +291,7 @@ Animator:
   m_GameObject: {fileID: 8619674488868403558}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: a7c9ff9d1610f3049b025a80b0e9a52f, type: 2}
+  m_Controller: {fileID: 22100000, guid: 87726c8ce464069469f339306c33365f, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
