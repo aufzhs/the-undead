@@ -110,6 +110,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHP: 100
   destroyOnDeath: 1
+  damageIndicatorPrefab: {fileID: 6830690466764654086, guid: ac4ddef1de5915b4badcceece77a13d2, type: 3}
+  damageIndicatorOffset: {x: 0, y: 0.15, z: 0}
 --- !u!114 &1548645842758252025
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -131,7 +133,6 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   row: 0
-  attackClip: {fileID: 8300000, guid: a0b3dcd34477ced4f92a349df7b3831c, type: 3}
   deathClip: {fileID: 8300000, guid: 46a40d1095d64204aa09c37bc7fe1002, type: 3}
 --- !u!61 &2874882316933514373
 BoxCollider2D:

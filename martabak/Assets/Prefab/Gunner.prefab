@@ -203,6 +203,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHP: 100
   destroyOnDeath: 1
+  damageIndicatorPrefab: {fileID: 6830690466764654086, guid: ac4ddef1de5915b4badcceece77a13d2, type: 3}
+  damageIndicatorOffset: {x: 0, y: 0.15, z: 0}
 --- !u!61 &2790025222620360461
 BoxCollider2D:
   m_ObjectHideFlags: 0
