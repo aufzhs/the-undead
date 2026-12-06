@@ -31,13 +31,20 @@ public class ZombieController : MonoBehaviour
     float attackTimer;
 
     public bool IsDead => health.IsDead;
+    Animator anim;
+    static readonly int IsAttackingHash = Animator.StringToHash("IsAttacking");
 
     void Awake()
     {
         health = GetComponent<Health>();
         health.OnDied += HandleDied;
+        anim = GetComponentInChildren<Animator>();   // baru
     }
 
+    void SetAttacking(bool value)                    // baru
+    {
+        if (anim != null) anim.SetBool(IsAttackingHash, value);
+    }
     void OnEnable() { Alive.Add(this); }
     void OnDisable() { Alive.Remove(this); }
 
@@ -55,6 +62,7 @@ public class ZombieController : MonoBehaviour
 
         if (hit.collider != null)
         {
+            SetAttacking(true);
             attackTimer -= Time.deltaTime;
             if (attackTimer <= 0f)
             {
@@ -68,6 +76,7 @@ public class ZombieController : MonoBehaviour
         }
         else
         {
+            SetAttacking(false);
             attackTimer = 0f; // begitu sampai target, langsung serang
             transform.position += Vector3.left * moveSpeed * Time.deltaTime;
 
